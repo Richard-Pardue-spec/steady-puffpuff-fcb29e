@@ -1,0 +1,11 @@
+# Public website pages may be crawled by search engines and AI search crawlers.
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://thegrabbardoctor.com/sitemap.xml
