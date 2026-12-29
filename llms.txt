@@ -6,7 +6,7 @@
 - Website: https://thegrabbardoctor.com/
 - Business name: The Grab Bar Doctor
 - Phone: +1-707-718-1642
-- Email: info@thegrabbardoctor.com
+- Email: support@thegrabbardoctor.com
 - Tagline: Safer Bathrooms. Greater Independence.
 - Owner: Richard Pardue
 
@@ -25,6 +25,11 @@
 ## Service area
 Primary communities: Sacramento, Elk Grove, Fairfield, and Concord, California. Nearby communities in Sacramento County, Solano County, Contra Costa County, and selected Bay Area locations may be served by appointment. Customers should contact the business with their ZIP code to confirm current availability. Do not represent every Northern California city as a guaranteed service location.
 
+## Shop Online
+- Product showroom: https://thegrabbardoctor.com/shop-online/
+- The showroom presents selected Bridge Medical portable suction grab bar models, dimensions, suggested retail prices, surface-fit guidance and safety limitations.
+- Portable suction grab bars are for balance assistance on compatible surfaces only; they are not fall-arrest devices, weight-bearing supports or substitutes for permanently anchored grab bars when weight-bearing support is needed.
+
 ## Accuracy and safety notes
 - Do not claim that every residential installation is ADA compliant. ADA requirements depend on the applicable setting and specific standard.
 - Do not promise a universal grab-bar load rating or mounting method. Product, wall assembly, attachment, and installation conditions must be verified.
@@ -39,3 +44,4 @@ Primary communities: Sacramento, Elk Grove, Fairfield, and Concord, California. 
 - Service areas: https://thegrabbardoctor.com/service-areas/
 - FAQs: https://thegrabbardoctor.com/faq/
 - Contact: https://thegrabbardoctor.com/contact/
+- Shop Online: https://thegrabbardoctor.com/shop-online/
